@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Sunlit Earth</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <div id="time-popup" class="hidden">
+        <div class="popup-content">
+            <div class="timezone-label" id="tz-label">Timezone</div>
+            <div class="time-display" id="time-display">00:00:00</div>
+            <div class="date-display" id="date-display">Date</div>
+            <div class="coords-display" id="coords-display">Lat/Lon</div>
+        </div>
+    </div>
+
+    <!-- The main module script -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
